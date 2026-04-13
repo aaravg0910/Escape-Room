@@ -1,0 +1,15 @@
+What is the period of f(x) = sin(2x)?|A:pi/2|B:pi|C:2pi|D:4pi|B|10
+What is the amplitude of f(x) = -3cos(x)?|A:-3|B:1/3|C:3|D:6|C|5
+log base 2 of 32 equals?|A:4|B:5|C:6|D:8|B|10
+What is sin(pi/2)?|A:0|B:-1|C:1/2|D:1|D|5
+What is the inverse of f(x) = e^x?|A:x^e|B:log(x)|C:ln(x)|D:1/e^x|C|10
+f(x) = 2^x is what type of function?|A:linear|B:quadratic|C:exponential|D:logarithmic|C|5
+What is cos(0)?|A:-1|B:0|C:1/2|D:1|D|5
+The domain of f(x) = sqrt(x) is?|A:all reals|B:x>0|C:x>=0|D:x<0|C|10
+What is the range of f(x) = x squared?|A:all reals|B:y>0|C:y>=0|D:y<=0|C|5
+What is the period of f(x) = tan(x)?|A:pi/2|B:pi|C:2pi|D:4pi|B|10
+What is log(100)?|A:1|B:2|C:10|D:20|B|5
+Which is vertex form of a parabola?|A:y=ax^2+bx+c|B:y=a(x-h)^2+k|C:y=mx+b|D:y=a/x|B|15
+What is sin(0)?|A:-1|B:0|C:1/2|D:1|B|5
+The vertical asymptote of f(x) = ln(x) is?|A:y=0|B:x=1|C:x=0|D:y=1|C|15
+What is cos(pi)?|A:0|B:1|C:-1|D:1/2|C|10
